@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Clínica Sorriso - Odontologia de excelência com cuidado e tecnologia avançada." />
+    <meta name="keywords" content="odontologia, dentista, clínica dental, sorriso, saúde bucal" />
+    <meta name="author" content="Clínica Sorriso" />
+    <title>Clínica Sorriso | Odontologia de Excelência</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div id="barra-topo" role="banner" aria-label="Informações de contato">
+        <div class="container">
+            <div class="topo-contato">
+                <a href="tel:+552121234567" aria-label="Ligar para a clínica">
+                    <i class="fas fa-phone" aria-hidden="true"></i>
+                    <span>(21) 2123-4567</span>
+                </a>
+                <a href="mailto:contato@clinicasorriso.com.br" aria-label="Enviar e-mail">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                    <span>contato@clinicasorriso.com.br</span>
+                </a>
+                <span>
+                    <i class="fas fa-clock" aria-hidden="true"></i>
+                    Seg-Sex: 08h-19h | Sáb: 08h-13h
+                </span>
+            </div>
+            <div class="topo-redes" aria-label="Redes sociais">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <header id="header" role="banner">
+        <div class="container">
+            <a href="#hero" class="logo" aria-label="Clínica Sorriso - Página inicial">
+                <div class="logo-icone" aria-hidden="true">
+                    <i class="fas fa-tooth"></i>
+                </div>
+                <div class="logo-texto">
+                    <span class="logo-nome">Clínica Sorriso</span>
+                    <span class="logo-slogan">Odontologia de Excelência</span>
+                </div>
+            </a>
+
+            <nav id="nav-principal" aria-label="Navegação principal">
+                <a href="#hero" class="ativo">Início</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#equipe">Equipe</a>
+                <a href="#planos">Planos</a>
+                <a href="#agendar" class="btn btn-primario" style="padding:0.5rem 1.2rem;">
+                    <i class="fas fa-calendar-plus" aria-hidden="true"></i> Agendar
+                </a>
+            </nav>
+
+            <button id="btn-menu" aria-label="Abrir/fechar menu" aria-expanded="false" aria-controls="nav-principal">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <section id="hero" aria-labelledby="hero-titulo">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-conteudo">
+                    <div class="hero-badge">
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                        Clínica referência no Rio de Janeiro
+                    </div>
+
+                    <h1 id="hero-titulo" class="hero-titulo">
+                        Seu sorriso merece<br>
+                        cuidado <em>especializado</em>
+                    </h1>
+
+                    <p class="hero-descricao">
+                        Combinamos tecnologia de ponta e atendimento humanizado para transformar a saúde bucal da sua família com conforto e confiança.
+                    </p>
+
+                    <div class="hero-acoes">
+                        <a href="#agendar" class="btn btn-primario">
+                            <i class="fas fa-calendar-plus" aria-hidden="true"></i>
+                            Agendar Consulta
+                        </a>
+                        <a href="#servicos" class="btn btn-contorno">
+                            <i class="fas fa-search" aria-hidden="true"></i>
+                            Nossos Serviços
+                        </a>
+                    </div>
+
+                    <div class="hero-stats" role="list" aria-label="Estatísticas da clínica">
+                        <div class="stat-item" role="listitem">
+                            <div class="stat-numero" data-contagem="1500" aria-label="Mais de 1500">0</div>
+                            <div class="stat-label">Pacientes Felizes</div>
+                        </div>
+                        <div class="stat-item" role="listitem">
+                            <div class="stat-numero" data-contagem="12" aria-label="Mais de 12">0</div>
+                            <div class="stat-label">Anos de Experiência</div>
+                        </div>
+                        <div class="stat-item" role="listitem">
+                            <div class="stat-numero" data-contagem="8" aria-label="8">0</div>
+                            <div class="stat-label">Especialistas</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
